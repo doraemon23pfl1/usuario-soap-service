@@ -1,0 +1,22 @@
+    <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+               targetNamespace="http://example.com/usuario"
+               elementFormDefault="qualified">
+
+        <xs:element name="UsuarioRequest">
+            <xs:complexType>
+                <xs:sequence>
+                    <xs:element name="nombre" type="xs:string"/>
+                    <xs:element name="edad" type="xs:int"/>
+                    <xs:element name="correo" type="xs:string"/>
+                </xs:sequence>
+            </xs:complexType>
+        </xs:element>
+
+        <xs:element name="UsuarioResponse">
+            <xs:complexType>
+                <xs:sequence>
+                    <xs:element name="mensaje" type="xs:string"/>
+                </xs:sequence>
+            </xs:complexType>
+        </xs:element>
+    </xs:schema>

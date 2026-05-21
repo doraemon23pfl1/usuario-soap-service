@@ -1,0 +1,11 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:usu="http://example.com/usuario">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <usu:UsuarioRequest>
+         <usu:nombre>Carlos Mendoza</usu:nombre>
+         <usu:edad>28</usu:edad>
+         <usu:correo>carlos@example.com</usu:correo>
+      </usu:UsuarioRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
